@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Magic Craft Box",
+  "version": "1.0",
+  "description": "Turn household items into screen-free DIY crafts for kids.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

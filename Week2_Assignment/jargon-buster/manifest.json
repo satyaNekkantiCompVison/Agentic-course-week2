@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Jargon Buster",
+  "version": "1.0",
+  "description": "Highlight complex text, right-click, and get it explained like you're 5.",
+  "permissions":["contextMenus", "storage", "scripting", "activeTab"],
+  "host_permissions":["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

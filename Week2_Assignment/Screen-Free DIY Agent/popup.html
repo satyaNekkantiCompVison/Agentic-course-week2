@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 320px; padding: 20px; background-color: #fdf6e3; color: #333; }
+    h2 { font-size: 20px; margin-top: 0; color: #d35400; }
+    label { font-size: 12px; font-weight: bold; color: #555; display: block; margin-bottom: 5px; }
+    input[type="password"], textarea { width: 100%; padding: 10px; margin-bottom: 15px; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc; font-family: inherit; }
+    textarea { height: 80px; resize: none; }
+    button { width: 100%; padding: 12px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; color: white; background-color: #e67e22; font-size: 15px; transition: 0.3s;}
+    button:hover { background-color: #d35400; }
+    button:disabled { background-color: #ccc; cursor: not-allowed; }
+    .status { font-size: 13px; margin-top: 15px; color: #555; text-align: center; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>✂️ Magic Craft Box</h2>
+  <p style="font-size: 12px; color: #666;">Enter the materials you have, and I'll invent a screen-free craft for your 3-year-old!</p>
+  
+  <label>Gemini API Key:</label>
+  <input type="password" id="apiKey" placeholder="Enter API Key">
+  
+  <label>What materials do you have?</label>
+  <textarea id="materials" placeholder="e.g., Cardboard box, toilet paper rolls, string, tape..."></textarea>
+  
+  <button id="generateBtn">🪄 Invent a Craft</button>
+  
+  <div class="status" id="statusArea"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

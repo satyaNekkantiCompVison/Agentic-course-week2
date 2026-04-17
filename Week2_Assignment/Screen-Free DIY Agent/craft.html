@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Your Magic Craft</title>
+    <style>
+        body { font-family: 'Comic Sans MS', 'Segoe UI', sans-serif; line-height: 1.6; padding: 40px; max-width: 800px; margin: auto; background-color: #fafafa;}
+        @media print {
+            body { padding: 0; background-color: white;}
+            button, .no-print { display: none !important; }
+        }
+        .header-buttons { margin-bottom: 20px; border-bottom: 2px dashed #ccc; padding-bottom: 20px;}
+        button { padding: 10px 20px; font-size: 16px; background-color: #e67e22; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight:bold;}
+    </style>
+</head>
+<body>
+    <div class="header-buttons no-print">
+        <!-- Removed inline onclick handler, added an ID instead -->
+        <button id="printBtn">🖨️ Save as PDF / Print</button>
+        <p style="font-size: 14px; color: #555;">Save this to PDF and take it to the craft table (leave the screen behind!)</p>
+    </div>
+    
+    <div id="craftContent">Generating your craft...</div>
+    
+    <!-- Link to the new external JS file -->
+    <script src="craft.js"></script>
+</body>
+</html>
